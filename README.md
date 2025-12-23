@@ -52,3 +52,48 @@ ARTA is a decentralized token built for open access, transparent value, and sust
 
 </body>
 </html>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0b0b0b;
+    color: #ffffff;
+    text-align: center;
+}
+
+header {
+    padding: 60px 20px;
+    background: linear-gradient(180deg, #111, #000);
+}
+
+.logo {
+    width: 120px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 42px;
+    color: gold;
+}
+
+h2 {
+    color: gold;
+    margin-bottom: 15px;
+}
+
+section {
+    padding: 50px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+ul, ol {
+    text-align: left;
+    display: inline-block;
+}
+
+footer {
+    padding: 20px;
+    background: #000;
+    font-size: 14px;
+    color: #aaa;
+}
